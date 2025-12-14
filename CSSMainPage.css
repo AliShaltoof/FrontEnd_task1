@@ -1,0 +1,225 @@
+.Header__content{
+    display: flex;
+    max-width:360px;
+    max-height: 80px;
+    background-color: rgb(34, 34, 34,1);
+    
+}
+
+.logo{
+max-width: 100px;
+max-height: 50px;
+margin-left: 135px;
+margin-top: -60px;
+}
+
+.navbar__item {
+    display: none;    
+}
+
+.navbar__auth{
+    display: none;    
+}
+.menue{
+    max-width: 24px;
+    max-height: 16.91px;
+    margin-top: 31px;
+    margin-left: 24px;
+}
+
+
+/***********************************/
+.search-section {
+  text-align: center;
+  background: #ffffff;
+}
+
+.search-section h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #f4f4f4;
+  border-radius: 30px;
+  padding: 6px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+.search-btn {
+  border: none;
+  background: #7ac943;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 300px;
+  display: block;
+  margin: 0 auto;
+}
+
+
+
+
+
+/****************** mobile cards css ******************/
+
+.featured-listing {
+    max-width: 328px;
+    max-height: 376px;
+    margin-left: 16px;
+    padding: 20px;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.featured-listing h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+
+.cards-container .card:nth-child(n+2) {
+    display: none;
+}
+
+.card {
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.Card-header{
+    display: flex;
+  justify-content: space-between;
+}
+
+.card-img {
+    position: relative;
+}
+
+.card-img img {
+    width: 100%;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+.badge {
+  position: absolute;
+  margin-top: 13.88px;
+  margin-left: 13.88px;
+  background: #ff6b6b;
+  color: #fff;
+  padding: 4px 10px;
+  font-size: 10px;
+  border-radius: 6px;
+  width: 54px;
+  height: 19px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+
+.badge.sale {
+    background: #3498db;
+    left: auto;
+    right: 10px;
+}
+
+.avatar {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    max-width: 38px;
+    max-height: 38px;
+    border-radius: 50%;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h3 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.card-content p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.distance {
+    font-size: 13px;
+    color: #999;
+}
+
+.details {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+    font-size: 14px;
+    color: #999;
+}
+
+.details span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.price-row strong {
+    font-size: 18px;
+}
+
+.actions {
+    font-size: 20px;
+    display: flex;
+    gap: 12px;
+    cursor: pointer;
+}
+/******************mobile first for *********************/
+.events{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center ;
+}
+
+.events .event-card:nth-child(n+2) {
+    display: none;
+}
